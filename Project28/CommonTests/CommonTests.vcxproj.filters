@@ -17,6 +17,9 @@
     <ClCompile Include="ResponseQueueTests.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="ClientListTests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClInclude Include="ProtocolTests.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -24,6 +27,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="ResponseQueueTests.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ClientListTests.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>
