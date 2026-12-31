@@ -50,8 +50,10 @@
     <ClCompile Include="CommonTests.cpp" />
     <ClCompile Include="ProtocolTests.cpp" />
     <ClCompile Include="RingBufferTests.cpp" />
+    <ClCompile Include="ResponseQueueTests.cpp" />
     <ClInclude Include="ProtocolTests.h" />
     <ClInclude Include="RingBufferTests.h" />
+    <ClInclude Include="ResponseQueueTests.h" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Common\Common.vcxproj">

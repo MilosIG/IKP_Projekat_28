@@ -45,9 +45,11 @@
     <ClCompile Include="Common.cpp" />
     <ClCompile Include="Protocol.cpp" />
     <ClCompile Include="RingBuffer.cpp" />
+    <ClCompile Include="ResponseQueue.cpp" />
     <ClInclude Include="Common.h" />
     <ClInclude Include="Protocol.h" />
     <ClInclude Include="RingBuffer.h" />
+    <ClInclude Include="ResponseQueue.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
 </Project>
