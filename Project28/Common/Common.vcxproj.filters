@@ -8,6 +8,9 @@
     <ClCompile Include="Common.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="Protocol.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClInclude Include="Common.h">
       <Filter>Header Files</Filter>
     </ClInclude>

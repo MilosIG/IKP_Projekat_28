@@ -1,5 +1,6 @@
 #pragma once
 
+#include <stddef.h>
 #include <stdint.h>
 
 // Wire sizes and offsets in bytes. Length includes the function code.
@@ -68,3 +69,23 @@ typedef struct ProtocolHeader
     uint16_t length;
     uint8_t functionCode;
 } ProtocolHeader;
+
+typedef enum FramePrefixResult
+{
+    FRAME_PREFIX_INCOMPLETE,
+    FRAME_PREFIX_INVALID,
+    FRAME_PREFIX_VALID
+} FramePrefixResult;
+
+// All helpers leave outputs unchanged on failure.
+// Transfer one unsigned 16-bit value in network byte order.
+bool WriteUInt16(uint8_t* buffer, size_t bufferSize, uint16_t value);
+bool ReadUInt16(const uint8_t* buffer, size_t bufferSize, uint16_t* value);
+
+// Transfer only the header. Check Length but preserve any function code.
+bool SerializeProtocolHeader(const ProtocolHeader* header, uint8_t* buffer, size_t bufferSize);
+bool DeserializeProtocolHeader(const uint8_t* buffer, size_t bufferSize, ProtocolHeader* header);
+
+// VALID gives the expected size even when the frame has not fully arrived.
+// Null arguments are INVALID. A short prefix is INCOMPLETE.
+FramePrefixResult InspectFramePrefix(const uint8_t* buffer, size_t availableBytes, size_t* frameSize);
