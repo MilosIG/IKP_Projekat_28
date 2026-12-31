@@ -49,7 +49,9 @@
   <ItemGroup>
     <ClCompile Include="CommonTests.cpp" />
     <ClCompile Include="ProtocolTests.cpp" />
+    <ClCompile Include="RingBufferTests.cpp" />
     <ClInclude Include="ProtocolTests.h" />
+    <ClInclude Include="RingBufferTests.h" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Common\Common.vcxproj">

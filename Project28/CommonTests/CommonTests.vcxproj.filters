@@ -11,7 +11,13 @@
     <ClCompile Include="ProtocolTests.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="RingBufferTests.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClInclude Include="ProtocolTests.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RingBufferTests.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

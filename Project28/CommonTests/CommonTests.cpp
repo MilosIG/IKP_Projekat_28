@@ -1,6 +1,9 @@
 #include "ProtocolTests.h"
+#include "RingBufferTests.h"
 
 int main()
 {
-    return RunProtocolTests() == 0 ? 0 : 1;
+    int failures = RunProtocolTests();
+    failures += RunRingBufferTests();
+    return failures == 0 ? 0 : 1;
 }
