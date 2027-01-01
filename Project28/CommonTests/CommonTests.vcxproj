@@ -39,7 +39,7 @@
       <PrecompiledHeader>NotUsing</PrecompiledHeader>
       <Optimization Condition="'$(Configuration)'=='Debug'">Disabled</Optimization>
       <Optimization Condition="'$(Configuration)'=='Release'">MaxSpeed</Optimization>
-      <AdditionalIncludeDirectories>..\Common;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>..\Common;..\NetworkLib;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Console</SubSystem>
@@ -53,15 +53,20 @@
     <ClCompile Include="ResponseQueueTests.cpp" />
     <ClCompile Include="ClientListTests.cpp" />
     <ClCompile Include="DeviceModelTests.cpp" />
+    <ClCompile Include="NetworkLibTests.cpp" />
     <ClInclude Include="ProtocolTests.h" />
     <ClInclude Include="RingBufferTests.h" />
     <ClInclude Include="ResponseQueueTests.h" />
     <ClInclude Include="ClientListTests.h" />
     <ClInclude Include="DeviceModelTests.h" />
+    <ClInclude Include="NetworkLibTests.h" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Common\Common.vcxproj">
       <Project>{B83562C4-D07A-4F69-AC35-8215AA676B80}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\NetworkLib\NetworkLib.vcxproj">
+      <Project>{EAE292DB-D07A-4F69-AC35-8215AA676B81}</Project>
     </ProjectReference>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
