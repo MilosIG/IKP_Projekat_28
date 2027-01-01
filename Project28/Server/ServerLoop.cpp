@@ -1,5 +1,6 @@
 #include "ServerLoop.h"
 #include "NetworkLib.h"
+#include "RequestParser.h"
 #include <stdio.h>
 
 bool InitializeServer(ServerState* server, unsigned long address, unsigned short port)
@@ -64,7 +65,13 @@ static bool ReceiveOnce(ClientConnection* client)
     if (received == 0)
         return false;
 
-    return RingBufferWrite(&client->receiveBuffer, bytes, (size_t)received);
+    if (!RingBufferWrite(&client->receiveBuffer, bytes, (size_t)received))
+        return false;
+
+    // STEP 9 examines only the head after new data arrives. Later frames wait
+    // until execution and response handling can safely consume the first one.
+    ParsedRequest request;
+    return InspectRequest(&client->receiveBuffer, &request) != REQUEST_INVALID_FRAMING;
 }
 
 bool RunServerIteration(ServerState* server)
@@ -78,7 +85,7 @@ bool RunServerIteration(ServerState* server)
     FD_SET(server->listener, &readable);
     for (ClientConnection* client = server->clients.head; client != NULL; client = client->next)
     {
-        // STEP 8 has no consumer yet. A full buffer also defers EOF detection.
+        // Inspection does not consume bytes. A full buffer also defers EOF detection.
         if (RingBufferGetFree(&client->receiveBuffer) != 0)
             FD_SET(client->socket, &readable);
     }

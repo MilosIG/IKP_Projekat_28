@@ -48,12 +48,14 @@
     <ClCompile Include="ResponseQueue.cpp" />
     <ClCompile Include="ClientList.cpp" />
     <ClCompile Include="DeviceModel.cpp" />
+    <ClCompile Include="RequestParser.cpp" />
     <ClInclude Include="Common.h" />
     <ClInclude Include="Protocol.h" />
     <ClInclude Include="RingBuffer.h" />
     <ClInclude Include="ResponseQueue.h" />
     <ClInclude Include="ClientList.h" />
     <ClInclude Include="DeviceModel.h" />
+    <ClInclude Include="RequestParser.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
 </Project>

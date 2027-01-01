@@ -3,6 +3,7 @@
 #include "ResponseQueueTests.h"
 #include "ClientListTests.h"
 #include "DeviceModelTests.h"
+#include "RequestParserTests.h"
 #include "NetworkLibTests.h"
 
 int main()
@@ -12,6 +13,7 @@ int main()
     failures += RunResponseQueueTests();
     failures += RunClientListTests();
     failures += RunDeviceModelTests();
+    failures += RunRequestParserTests();
     failures += RunNetworkLibTests();
     return failures == 0 ? 0 : 1;
 }
