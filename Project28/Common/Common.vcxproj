@@ -49,6 +49,7 @@
     <ClCompile Include="ClientList.cpp" />
     <ClCompile Include="DeviceModel.cpp" />
     <ClCompile Include="RequestParser.cpp" />
+    <ClCompile Include="RequestProcessor.cpp" />
     <ClInclude Include="Common.h" />
     <ClInclude Include="Protocol.h" />
     <ClInclude Include="RingBuffer.h" />
@@ -56,6 +57,7 @@
     <ClInclude Include="ClientList.h" />
     <ClInclude Include="DeviceModel.h" />
     <ClInclude Include="RequestParser.h" />
+    <ClInclude Include="RequestProcessor.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
 </Project>

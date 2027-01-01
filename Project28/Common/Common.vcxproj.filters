@@ -26,6 +26,9 @@
     <ClCompile Include="RequestParser.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="RequestProcessor.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClInclude Include="Common.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -45,6 +48,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="RequestParser.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="RequestProcessor.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

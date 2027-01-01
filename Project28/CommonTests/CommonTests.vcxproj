@@ -54,6 +54,7 @@
     <ClCompile Include="ClientListTests.cpp" />
     <ClCompile Include="DeviceModelTests.cpp" />
     <ClCompile Include="RequestParserTests.cpp" />
+    <ClCompile Include="RequestProcessorTests.cpp" />
     <ClCompile Include="NetworkLibTests.cpp" />
     <ClInclude Include="ProtocolTests.h" />
     <ClInclude Include="RingBufferTests.h" />
@@ -61,6 +62,7 @@
     <ClInclude Include="ClientListTests.h" />
     <ClInclude Include="DeviceModelTests.h" />
     <ClInclude Include="RequestParserTests.h" />
+    <ClInclude Include="RequestProcessorTests.h" />
     <ClInclude Include="NetworkLibTests.h" />
   </ItemGroup>
   <ItemGroup>
