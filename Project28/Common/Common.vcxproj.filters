@@ -20,6 +20,9 @@
     <ClCompile Include="ClientList.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="DeviceModel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
     <ClInclude Include="Common.h">
       <Filter>Header Files</Filter>
     </ClInclude>
@@ -33,6 +36,9 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="ClientList.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="DeviceModel.h">
       <Filter>Header Files</Filter>
     </ClInclude>
   </ItemGroup>

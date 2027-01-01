@@ -52,10 +52,12 @@
     <ClCompile Include="RingBufferTests.cpp" />
     <ClCompile Include="ResponseQueueTests.cpp" />
     <ClCompile Include="ClientListTests.cpp" />
+    <ClCompile Include="DeviceModelTests.cpp" />
     <ClInclude Include="ProtocolTests.h" />
     <ClInclude Include="RingBufferTests.h" />
     <ClInclude Include="ResponseQueueTests.h" />
     <ClInclude Include="ClientListTests.h" />
+    <ClInclude Include="DeviceModelTests.h" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Common\Common.vcxproj">
