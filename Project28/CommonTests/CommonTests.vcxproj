@@ -48,6 +48,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="CommonTests.cpp" />
+    <ClCompile Include="PendingTableTests.cpp" />
     <ClCompile Include="ProtocolTests.cpp" />
     <ClCompile Include="RingBufferTests.cpp" />
     <ClCompile Include="ResponseQueueTests.cpp" />
@@ -56,6 +57,7 @@
     <ClCompile Include="RequestParserTests.cpp" />
     <ClCompile Include="RequestProcessorTests.cpp" />
     <ClCompile Include="NetworkLibTests.cpp" />
+    <ClInclude Include="PendingTableTests.h" />
     <ClInclude Include="ProtocolTests.h" />
     <ClInclude Include="RingBufferTests.h" />
     <ClInclude Include="ResponseQueueTests.h" />

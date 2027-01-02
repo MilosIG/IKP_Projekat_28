@@ -43,6 +43,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="Common.cpp" />
+    <ClCompile Include="PendingTable.cpp" />
     <ClCompile Include="Protocol.cpp" />
     <ClCompile Include="RingBuffer.cpp" />
     <ClCompile Include="ResponseQueue.cpp" />
@@ -51,6 +52,7 @@
     <ClCompile Include="RequestParser.cpp" />
     <ClCompile Include="RequestProcessor.cpp" />
     <ClInclude Include="Common.h" />
+    <ClInclude Include="PendingTable.h" />
     <ClInclude Include="Protocol.h" />
     <ClInclude Include="RingBuffer.h" />
     <ClInclude Include="ResponseQueue.h" />

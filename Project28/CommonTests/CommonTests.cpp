@@ -6,6 +6,7 @@
 #include "RequestParserTests.h"
 #include "RequestProcessorTests.h"
 #include "NetworkLibTests.h"
+#include "PendingTableTests.h"
 
 int main()
 {
@@ -17,5 +18,6 @@ int main()
     failures += RunRequestParserTests();
     failures += RunRequestProcessorTests();
     failures += RunNetworkLibTests();
+    failures += RunPendingTableTests();
     return failures == 0 ? 0 : 1;
 }

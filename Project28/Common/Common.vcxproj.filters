@@ -53,5 +53,9 @@
     <ClInclude Include="RequestProcessor.h">
       <Filter>Header Files</Filter>
     </ClInclude>
+    <ClCompile Include="PendingTable.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="PendingTable.h" />
   </ItemGroup>
 </Project>
