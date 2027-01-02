@@ -7,6 +7,8 @@
 #include "RequestProcessorTests.h"
 #include "NetworkLibTests.h"
 #include "PendingTableTests.h"
+#include "ClientProtocolTests.h"
+
 
 int main()
 {
@@ -19,5 +21,6 @@ int main()
     failures += RunRequestProcessorTests();
     failures += RunNetworkLibTests();
     failures += RunPendingTableTests();
+    failures += RunClientProtocolTests();
     return failures == 0 ? 0 : 1;
 }

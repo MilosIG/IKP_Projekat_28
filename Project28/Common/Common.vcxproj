@@ -42,6 +42,7 @@
     </ClCompile>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="ClientProtocol.cpp" />
     <ClCompile Include="Common.cpp" />
     <ClCompile Include="PendingTable.cpp" />
     <ClCompile Include="Protocol.cpp" />
@@ -51,6 +52,7 @@
     <ClCompile Include="DeviceModel.cpp" />
     <ClCompile Include="RequestParser.cpp" />
     <ClCompile Include="RequestProcessor.cpp" />
+    <ClInclude Include="ClientProtocol.h" />
     <ClInclude Include="Common.h" />
     <ClInclude Include="PendingTable.h" />
     <ClInclude Include="Protocol.h" />

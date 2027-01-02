@@ -54,8 +54,10 @@
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClCompile Include="PendingTable.cpp" />
+    <ClCompile Include="ClientProtocol.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="PendingTable.h" />
+    <ClInclude Include="ClientProtocol.h" />
   </ItemGroup>
 </Project>
